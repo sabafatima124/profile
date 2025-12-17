@@ -1,0 +1,64 @@
+.card{
+    border: 1px solid black;
+    padding: 5px 5px 5px 5px;
+    background-color: rgb(206, 183, 226);
+}
+
+.btn{
+    text-decoration: none;
+    color: azure;
+    /* border: 2px solid plum; */
+    width: 40px;
+    height: 50px;
+    background-color: rgb(178, 122, 230);
+    padding: 3px 3px 3px 3px;
+    border-radius: 10px;
+}
+.card-2{
+    border: 1px solid black;
+    padding: 5px 5px 5px 5px;
+    background-color: rgb(224, 173, 220);
+}
+
+.btn-2{
+    text-decoration: none;
+    color: azure;
+    /* border: 2px solid plum; */
+    width: 40px;
+    height: 50px;
+    background-color: rgb(218, 98, 218);
+    padding: 3px 3px 3px 3px;
+    border-radius: 10px;
+}
+.main{
+    display: flex;
+    gap: 10px;
+}
+.card-3{
+    border: 1px solid black;
+    padding: 5px 5px 5px 5px;
+    background-color: rgb(192, 94, 115);
+}
+
+.btn-3{
+    text-decoration: none;
+    color: azure;
+    /* border: 2px solid plum; */
+    width: 40px;
+    height: 50px;
+    background-color: rgb(223, 55, 91);
+    padding: 2px 2px 2px 2px;
+    border-radius: 10px;
+}
+.nav-item{display: inline;
+    text-decoration: none;
+    gap: 10px;
+}
+.inline{
+    background-color: #9ebdd3;
+    border-radius: 10px;
+}
+.home{
+    display: inline;
+    display: flex;
+}
